@@ -85,3 +85,14 @@ This project uses Tesseract.js and its OCR dependencies.
 
 Please retain the licenses and notices required by
 the included third-party libraries and language models.
+
+## 🤖 AI Development Assistant
+
+Microsoft Copilot (Microsoft)
+
+Assisted with extension development and code generation.
+Helped integrate Tesseract.js OCR.
+Assisted with the floating popup interface.
+Provided technical guidance.
+
+Microsoft Copilot was used as an AI development assistant. This project is not officially affiliated with or endorsed by Microsoft.
